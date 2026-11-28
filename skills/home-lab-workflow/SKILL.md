@@ -21,6 +21,8 @@ Use the documented script interface first. Inspect implementation only for a con
 
 Publish reviewable work automatically. Reports stay outside Git until explicitly deleted; preview cleanup never deletes them. Keep preview links in chat. Reuse each worktree/service allocation and never recycle a retired URL for unrelated work.
 
+When a build, install, or native-library loader fails while using temporary storage, test a write as the affected user in the directory the tool uses. Check the user quota if the write fails, even when the filesystem shows free space.
+
 Match checks to the task. A transport check does not prove browser behavior. Do not start Mac diagnostics without a reported client failure or evidence requiring them. State Mac access as untested when only server checks ran. Investigate failed required checks before claiming readiness; an expected diagnostic failure can establish a problem without being a successful delivery.
 
 Keep previews running until explicitly stopped, or until both the task is finished and its code is merged. Keep their worktrees while active. Before removing a checkout, inspect all its services, uncommitted files, and unpushed commits; preserve uncertain work. Enabled startup is not proof of tested reboot recovery.
