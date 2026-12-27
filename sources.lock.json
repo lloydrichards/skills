@@ -1,6 +1,73 @@
 {
   "schema": 1,
   "sources": {
+    "design-control-loop": {
+      "repository": "K-Mistele/anti-slop",
+      "commit": "82550e3682368fc31b4490c3891f6c6c8e07436c",
+      "path": "skills/design-control-loop",
+      "revision_basis": "initial catalog pin",
+      "files": {
+        "UPSTREAM-LICENSE": {
+          "sha256": "10ed33bf340d6d63dc0633dfc917a346b369b6aa41fe20734aefc6a3fb75ba17",
+          "executable": false
+        },
+        "LICENSE": {
+          "sha256": "5f13c18ea00ea5c1384f41745feeca774079164f7f59a92e4ac0899ad217b26f",
+          "executable": false
+        },
+        "SKILL.md": {
+          "sha256": "04eb57bd01865af8c6023b178ccead5b5a67677bb1a433b8244e76ce7c53944c",
+          "executable": false
+        },
+        "UPSTREAM.md": {
+          "sha256": "20f3337e4f638490a989d03cfc7f25e4680829d46b7994e6cac5f19b543081e5",
+          "executable": false
+        },
+        "references/agent-iteration.ts": {
+          "sha256": "b7a4b53d388faef2a677b11d8b38e44ac53bc8a6734ef905b76afa2f4a0fc6ec",
+          "executable": false
+        },
+        "references/agent-runner-templates.md": {
+          "sha256": "add0e8e771f79f98c3d5e9a30b5d4a9f583a6496908e4edac4ec30171365520a",
+          "executable": false
+        },
+        "references/control-loop-taxonomy.md": {
+          "sha256": "03bf2e862f8322cc698c0ace1b63450b23f0a908794976a0be8780b6617be3fa",
+          "executable": false
+        },
+        "references/example-control-loop.md": {
+          "sha256": "faee7f1f7ffb0f98edbd2c985da75e5c2c8b8e5d0bbc427db3ac98b9a64a2219",
+          "executable": false
+        },
+        "references/example-skill.md": {
+          "sha256": "2610898e4fef5ae4f296bf711d539df42862bad4266642b19809fcad87322c94",
+          "executable": false
+        },
+        "references/memory-template.md": {
+          "sha256": "df37b1f52cdfdb804f71f5e5e8fccd1174e9a217d6fbf603951beb1039ce06e1",
+          "executable": false
+        },
+        "references/prompt-template.md": {
+          "sha256": "8b9a1d76321adfe73b05eff2f4601492bd209caad47eb4fe0390978b48078988",
+          "executable": false
+        },
+        "references/response-template.md": {
+          "sha256": "083743eb8bdc117c70450c24ed5dcc3194d34932bb42f2493d866e4809a24d99",
+          "executable": false
+        },
+        "references/skill-template.md": {
+          "sha256": "d1acee14854ee6a6d0f5522fa8afc11390fe8182f9a350d4f9403b790adae2e1",
+          "executable": false
+        },
+        "references/workflow-template.yml": {
+          "sha256": "a80828159bd01f099d3e48725395359e8f20a1dc824dc21c742d2c669ddfe563",
+          "executable": false
+        }
+      },
+      "license_files": {
+        "UPSTREAM-LICENSE": "LICENSE"
+      }
+    },
     "improve-codebase-architecture": {
       "repository": "mattpocock/skills",
       "commit": "d80fa0f4ebe0c5714af0adf8670336065233ecc6",
