@@ -114,6 +114,13 @@
       },
       "dependencies": []
     },
+    "design-control-loop": {
+      "ownership": "third-party",
+      "source": {
+        "locked": "design-control-loop"
+      },
+      "dependencies": []
+    },
     "improve-codebase-architecture": {
       "ownership": "third-party",
       "source": {
@@ -323,6 +330,7 @@
       "bro",
       "but",
       "comment-auditor",
+      "design-control-loop",
       "effect",
       "gauntlet-loop",
       "grilling",
